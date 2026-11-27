@@ -12,6 +12,14 @@
         'HEG-010' => 'HEG-010.jpg',
         'HEG-011' => 'HEG-011.jpg',
         'HEG-012' => 'HEG-012.jpg',
+        'HEG-013' => 'HEG-013.jpg',
+        'HEG-014' => 'HEG-014.jpg',
+        'HEG-015' => 'HEG-015.jpg',
+        'HEG-016' => 'HEG-016.webp',
+        'HEG-017' => 'HEG-017.jpg',
+        'HEG-018' => 'HEG-018.jpg',
+        'HEG-019' => 'HEG-019.jpg',
+        'HEG-020' => 'HEG-020.jpg',
     ];
     $illustrations = [
         'HEG-001' => 'cement',

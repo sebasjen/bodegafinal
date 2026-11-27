@@ -22,7 +22,7 @@ Escuela Profesional de Ingeniería de Sistemas.
 - Consulta de ubicación física de productos.
 - Identificación de productos con stock bajo.
 - Resumen general del inventario.
-- Fotografías locales para algunos productos de demostración; el resto conserva sus ilustraciones animadas.
+- Fotografías locales para los productos de demostración.
 - Asistente conversacional integrado.
 - Conversaciones con contexto por sesión.
 
